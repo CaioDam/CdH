@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crônicas da Humanidade - Grandes Marcos da História</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+    <header>
+        <div class="header-content">
+            <h1>📜 Crônicas da Humanidade 🚀</h1>
+            <p>Explore as eras que moldaram a humanidade, seus eventos e seus gênios.</p>
+        </div>
+        <button id="darkModeToggle" class="dark-mode-button">🌙 Modo Escuro</button>
+    </header>
+
+    <main>
+        <nav id="menu-eras">
+            <h2>Escolha uma Era:</h2>
+            <button onclick="mudarEra('pre_historia')">Idade da Pedra / Pré-História</button>
+            <button onclick="mudarEra('idade_do_bronze')">Idade do Bronze (Civilizações)</button>
+            <button onclick="mudarEra('antiga')">Idade Antiga (Clássica)</button>
+            <button onclick="mudarEra('media')">Idade Média</button>
+            <button onclick="mudarEra('moderna')">Idade Moderna (Renascimento)</button>
+            <button onclick="mudarEra('contemporanea')">Idade Contemporânea</button>
+            <button onclick="mudarEra('era_espacial')">Era Espacial (Tecnológica)</button>
+        </nav>
+
+        <section id="conteudo-era">
+            <h2>Bem-vindo(a) às Crônicas da Humanidade!</h2>
+            <p>Selecione uma era no menu lateral para começar sua viagem pela história e descobrir seus grandes marcos e personalidades.</p>
+            
+            <div class="era-imagem-container">
+                <img id="imagem-era" src="" alt="Imagem representativa da era" style="display: none;">
+                <p class="legenda-era" style="display: none;"></p>
+            </div>
+
+            <div class="card-personalidade" style="display: none;">
+                <h3>Personalidade em Destaque:</h3>
+                <div class="personalidade-imagem-container">
+                    <img id="imagem-personalidade" src="" alt="Foto da personalidade" style="display: none;">
+                    <p class="legenda-personalidade" style="display: none;"></p>
+                </div>
+                <p>Nome, área e a razão da importância.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido como um projeto de estudo histórico e web por Caio Damasceno de Oliveira.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
